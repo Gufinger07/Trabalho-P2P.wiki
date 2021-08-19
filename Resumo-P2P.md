@@ -35,4 +35,36 @@ O módulo de backup também pode fazer a publicação dos arquivos por meio do C
 Quando os arquivos locais são publicados, uma  requisição de arquivos remotos é enviada aos parceiros da ferramenta, os anúncios são analisados para verificar a existência de arquivos remotos, para cada arquivo encontrado é feito a varredura no repositório local, caso não sendo encontrado um arquivo correspondente, ele é solicitado a o nó remoto para download, caso seja encontrado no repositório local um arquivo com o mesmo nome, é feita outra verificação para saber se os arquivos são idênticos ou não, se for, não é necessário fazer uma requisição de download do arquivo ao nó remoto, mas se os nomes dos arquivos forem iguais, porém as assinaturas diferentes,  o conteúdo do arquivo remoto pode ter sido modificado, necessitando de um novo download.
 Após a requisição do download é feito o controle da transmissão do arquivo por meio de threads, que é responsável por fazer a transmissão do arquivo de forma fragmentada. Somente após o término da cópia dos arquivos é realizada a publicação dos arquivos locais e a busca de arquivos remotos
 
+BARCELOS, M. P.; GASPARY, L. P.
+Fundamentos, tecnologias e tendências rumo
+a redes P2P seguras. In: BREITMAN, K.;
+ANIDO, R. Atualizações em informática. Rio
+de Janeiro: PUC-Rio , SBC, 2006.
+BROOKSHIER, D. et al. JXTA: Java P2P
+Programming. Indianapolis: Sams Publ.,
+2002.
+COULOURIS, G. Sistemas distribuídos:
+conceitos e projeto. São Paulo: Pearson
+Education, 2007. v.4.
+DEVMEDIA. JXTA – Parte II. 2015. Disponível
+
+em: <http://www.devmedia.com.br/jxta-
+parte-ii/6054>. Acesso em: 19 jun. 2015.
+
+FLENNER, R. et al. Java P2P Unleashed.
+Indianapolis: Sams Publ., 2002.
+GRADECKI, J. D. Mastering JXTA: building java
+peer-to-peer applications. John Wiley &
+Sons, 2002.
+STEINMETZ, R.; WEHRLE, K. Peer-to-peer
+systems and applications. Berlin: Springer,
+2005. https://doi.org/10.1007/11530657
+SCHODER, D.; FISCHBACH, K. Peer-to-peer
+prospects. Communications of the ACM,
+v.46. n.2, p.27–29, 2003.
+https://doi.org/10.1145/606272.606294
+TAYLOR, I. J. From P2P to web services and
+grids – peers in a client/server world. Unites
+States: Springer, 2005.
+
 
